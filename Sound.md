@@ -1,5 +1,3 @@
-# Sound
-
 Intro
 
 ## Ambient
