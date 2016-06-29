@@ -1,4 +1,4 @@
-Welcome to the TyrBorn wiki!
+Welcome to the Game Design Document for the Game TyrBorn!
 
 * [[Game Overview|Game Overview]]
 * [[Gameplay \ Mechanics|Gameplay Mechanics]]
