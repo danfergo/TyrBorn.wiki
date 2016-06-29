@@ -1,1 +1,5 @@
-New Page
+# Story
+
+Intro
+
+## Characters
