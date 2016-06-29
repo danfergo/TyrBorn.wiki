@@ -2,8 +2,8 @@
 
 Intro
 
-| Action         | Key               |
-|----------------|-------------------|
+|     Action     |        Key        |
+|:--------------:|:-----------------:|
 | Move Forwards  | W                 |
 | Move Backwards | S                 |
 | Move Left      | A                 |
