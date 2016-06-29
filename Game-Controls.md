@@ -1,5 +1,3 @@
-# Game Controls
-
 Intro
 
 |     Action     |        Key        |
