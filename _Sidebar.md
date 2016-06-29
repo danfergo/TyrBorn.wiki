@@ -26,7 +26,6 @@
   * [[Pickups|Sound#pickups]]
   * [[Hits & Dying|Sound#hits--dying]]
   * [[Speeches|Sound#speeches]]
-  * [[|Sound#]]
 * [[User Interface|User Interface]]
   * [[Menu|User Interface#menu]]
   * [[Hearts|User Interface#hearts]]
