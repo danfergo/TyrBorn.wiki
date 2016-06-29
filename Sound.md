@@ -14,7 +14,7 @@ Intro
 
 ...
 
-## Hits / Death sound
+## Hits & Dying
 
 ...
 
