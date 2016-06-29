@@ -4,7 +4,7 @@
   * [[Game Background|Game Overview#game-background]]
   * [[Genre|Game Overview#genre]]
   * [[Target Audience|Game Overview#target-audience]]
-* [[Gameplay & Mechanics|Gameplay Mechanics]]
+* [[Gameplay \ Mechanics|Gameplay Mechanics]]
   * [[NPCs|Gameplay Mechanics#npcs]]
   * [[Game Progress|Gameplay Mechanics#game-progress]]
   * [[Game HUD|Gameplay Mechanics#game-hud]]
