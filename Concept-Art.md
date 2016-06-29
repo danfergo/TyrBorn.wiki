@@ -1,5 +1,3 @@
-# Concept Art
-
 Intro
 
 ## Tim
