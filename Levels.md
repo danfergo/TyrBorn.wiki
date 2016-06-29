@@ -1,5 +1,3 @@
-# Levels
-
 Intro
 
 ## Earth Level
