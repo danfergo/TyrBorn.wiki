@@ -1,5 +1,3 @@
-# Story
-
 Intro
 
 ## Characters
