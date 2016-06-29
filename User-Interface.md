@@ -1,5 +1,3 @@
-# User Interface
-
 Intro
 
 ## Menu
