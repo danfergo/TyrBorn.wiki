@@ -1,5 +1,3 @@
-# Gameplay Mechanics
-
 Intro
 
 ## NPCs
