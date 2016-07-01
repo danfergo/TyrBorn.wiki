@@ -21,16 +21,16 @@ After getting all souls needed, Tim can choose to explore the world search for a
 ## Water Level
 
 The level stars at the smallest planet where Tim meats the Wiseman. This has the goal to introduce to the player to the gravity mechanics.
-[![](https://i.gyazo.com/6af3920d8826e7a209d104ce0b207648.png)](https://gyazo.com/6af3920d8826e7a209d104ce0b207648)
+![](https://i.gyazo.com/6af3920d8826e7a209d104ce0b207648.png)
 
 The second planet, much larger than the previous one, introduces the moon mechanic where the player must travel to it to catch the fifth star. For this, the player must use the planet-moon teleports.
-[![](https://i.gyazo.com/006847100087e85491f5184ced00b74f.png)](https://gyazo.com/006847100087e85491f5184ced00b74f)
+![](https://i.gyazo.com/006847100087e85491f5184ced00b74f.png)
 
 The third planet introduces a new complexity to the traveling with moons. As it is divided by a giant wall, the player must use one moon to travel to the other side. In this plant, two exist with trajectories orthogonal to each other in such a way that the player must use the teleport to travel to the first, jump from one to the other to cross the wall and finally jump to the planet. 
-[![](https://i.gyazo.com/574a62fa1c3a541b085f92c16b2b73f7.png)](https://gyazo.com/574a62fa1c3a541b085f92c16b2b73f7)
+![](https://i.gyazo.com/574a62fa1c3a541b085f92c16b2b73f7.png)
 
 The final platform, is an island, where the player must free the water that was imprisoned by the Darkness.
-[![](https://i.gyazo.com/ea06f7e79acc16e252bc81a33950151b.png)](https://gyazo.com/ea06f7e79acc16e252bc81a33950151b)
+![](https://i.gyazo.com/ea06f7e79acc16e252bc81a33950151b.png)
 
 ### Programming Challenges
 
