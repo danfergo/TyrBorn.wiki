@@ -19,6 +19,8 @@ After getting all souls needed, Tim can choose to explore the world search for a
 ![Following the road](http://i.imgur.com/rPCU2JH.jpg) 
 
 ## Water Level
+![](http://i.imgur.com/lrFynhs.png)
+![](http://i.imgur.com/H71NfLB.png)
 
 The level stars at the smallest planet where Tim meats the Wiseman. This has the goal to introduce to the player to the gravity mechanics.
 ![](https://i.gyazo.com/6af3920d8826e7a209d104ce0b207648.png)
