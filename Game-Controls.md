@@ -1,5 +1,3 @@
-Intro
-
 | Action         | Key         | Alternate Key |
 |----------------|-------------|---------------|
 | Move Forwards  | w           | up            |
