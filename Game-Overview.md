@@ -13,6 +13,7 @@
  - 3 levels of action.
  - A mix between real dimension and an alternative dimension.
  - Easy understandable UI
+ - Amazing sounds for diverse situations
  - Easter Eggs
  - Cheats
 
