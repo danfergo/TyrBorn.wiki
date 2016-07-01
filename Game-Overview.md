@@ -1,5 +1,6 @@
 ## Game Concept
 
+***TyrBorn***  is a 3D game in which Tim, the main caracter, has to save multiple dimensions of reality from darkness, a long destroyed enemy that awaked and tries to conquer the multiverse. In order to save the multiverse, Tim has to travel through portals and complete several challenges in each one of the dimensions.
 
 ## Features
 
@@ -11,9 +12,9 @@
  - Puzzles that need to be solved in order to continue with the story.
  - 3 levels of action.
  - A mix between real dimension and an alternative dimension.
- - Easy understandable UI.
+ - Easy understandable UI
  - Easter Eggs
- - Cheats.
+ - Cheats
 
 ## Game Background
 A long time ago when the human race were only a thought of a yet to be born God, the universe experienced the longest, darkest and evil war. Gods were killed, stars were burned, planets used as shields and destroyed, entire races decimated... until ten of the most bravest warriors commanded by Tyr decided to destroy an entire galaxy where the DeBladood race were hiding. And so they did.. With the ultimate sacrifice the enemy was defeated.
