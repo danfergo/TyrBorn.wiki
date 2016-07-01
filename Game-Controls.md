@@ -1,12 +1,12 @@
 Intro
 
-|     Action     |        Key        |
-|:--------------:|:-----------------:|
-| Move Forwards  | W                 |
-| Move Backwards | S                 |
-| Move Left      | A                 |
-| Move Right     | D                 |
-| Attack         | Right Mouse Click |
-| Alt. Attack    | Left Mouse Click  |
-| Jump           | Spacebar          |
-| Next Dialogue  | U                 |
+| Action         | Key         | Alternate Key |
+|----------------|-------------|---------------|
+| Move Forwards  | w           | up            |
+| Move Backwards | s           | down          |
+| Move Left      | a           | left          |
+| Move Right     | d           | right         |
+| Attack         | Right Click |               |
+| Jump           | Spacebar    |               |
+| Next Dialogue  | u           |               |
+| Cheats         | \           |               |
