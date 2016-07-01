@@ -27,7 +27,7 @@ This character is the evil one. Although Tim only saw it in the end, it is possi
 
 ![Darkness minion](http://i.imgur.com/302JCJJ.png)
 
-This characters are the common enemies that exist in the multiple dimensions where Tim have to go. They are not very smart however they are a eminent danger to Tim. 
+This characters are the common enemies that exist in the multiple dimensions where Tim have to go. They are not very smart however they are an eminent danger to Tim. 
 
  - IDLE
 	 - [Idle Animation](http://i.imgur.com/e9MuleT.gifv)
