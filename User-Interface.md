@@ -19,8 +19,8 @@ They are shown in the screenshot below on the bottom left corner.
 
 ## Stars
 
-...
+The stars indicate the number of stars that the play has. They are used in interplanet teleporters and interdimentions. The player can get them by picking um stars or souls that are found around each level.
 
 ## Rays
 
-...
+Rays are the lightning found in the bottom right corner of the screen. They are used to teleport to moons in the water level and to cast spells (Not yet implemented). The player can get them by picking up lightning objects spread around the level or those dropped by monsters.
