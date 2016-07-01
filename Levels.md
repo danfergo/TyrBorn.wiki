@@ -2,7 +2,7 @@ Currently ***TyrBorn*** has three fully developed levels, in which Tim has to co
 
 ## Earth Level
 
-This level represents the "real" dimension for team. It's there where Tim lived is entire life until now.
+This level represents the "real" dimension for Tim. It's there where Tim lived is entire life until now.
 
 ![Tim first position](http://i.imgur.com/wtds98K.jpg)
 
