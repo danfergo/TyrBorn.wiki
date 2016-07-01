@@ -17,7 +17,6 @@ Welcome to the Game Design Document for the Game TyrBorn!
   * [[Earth Level|Levels#earth-level]]
   * [[Water Level|Levels#water-level]]
   * [[Darkeness Den Level|Levels#darkness-den-level]]
-* [[Configuration|Configuration]]
 * [[Concept Art|Concept Art]]
   * [[Tim|Concept Art#tim]]
   * [[Darkness|Concept Art#darkness]]
@@ -35,4 +34,5 @@ Welcome to the Game Design Document for the Game TyrBorn!
   * [[Rays|User Interface#rays]]
 * [[AI|AI]]
 * [[Game Controls|Game Controls]]
+* [[Cheats|Cheats]]
 * [[Videos|Videos]]
