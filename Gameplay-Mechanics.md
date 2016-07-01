@@ -23,3 +23,5 @@ The game's heads-up display shows the 3 different concerning variables:
 
 ## Player
 
+In order to fulfill its missions the player, in addition to travel, the player must use is sword to attack the minion enemies, jump in time to move from platforms and access constrained world zones, search the 4 stars required to activate, the energy to surpass the smaller obstacles and manage its health.
+ 
