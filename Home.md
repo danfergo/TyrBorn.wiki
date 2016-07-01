@@ -11,8 +11,6 @@ Welcome to the Game Design Document for the Game TyrBorn!
   * [[Game Progress|Gameplay Mechanics#game-progress]]
   * [[Game HUD|Gameplay Mechanics#game-hud]]
   * [[Player|Gameplay Mechanics#player]]
-* [[Story|Story]]
-  * [[Characters|Story#characters]]
 * [[Levels|Levels]]
   * [[Earth Level|Levels#earth-level]]
   * [[Water Level|Levels#water-level]]
