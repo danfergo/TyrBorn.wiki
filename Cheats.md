@@ -12,7 +12,7 @@ Activate cheats using "\\" key
 
 * **life \<amount\>** - set hitpoints (multiples of 10)
 
-* On the level Water, change to planets using the following
+* On the Water level, change to planets using the following
   * **earth**
   * **mars**
   * **jupiter**
