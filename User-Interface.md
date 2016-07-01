@@ -10,7 +10,7 @@ In all levels the player has hearts that represents the amount of life of the pl
 
 There are 2
 
-![3 and a half hearts](http://i.imgur.com/rPCU2JH.jpg) 
+![2 and a half hearts](http://i.imgur.com/rPCU2JH.jpg) 
 
 ## Stars
 
