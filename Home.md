@@ -20,6 +20,7 @@ Welcome to the Game Design Document for the Game TyrBorn!
 * [[Concept Art|Concept Art]]
   * [[Tim|Concept Art#tim]]
   * [[Darkness|Concept Art#darkness]]
+  * [[Darkness Minions|Concept Art#darkness-minions]]
   * [[Wise Man|Concept Art#wise-man]]
 * [[Sound|Sound]]
   * [[Ambient|Sound#ambient]]
