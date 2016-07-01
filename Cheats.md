@@ -1,14 +1,14 @@
-* lwater - change to Level Water
+* **lwater** - change to Level Water
 
-* learth - change to Level Earth
+* **learth** - change to Level Earth
 
-* lend - change to Level End
+* **lend** - change to Level End
 
-* stars <amount> - set number of stars
+* **stars <amount>** - set number of stars
 
-* rays <amount> - set number of rays
+* **rays <amount>** - set number of rays
 
-* life <amount> - set hitpoints (multiples of 10)
+* **life <amount>** - set hitpoints (multiples of 10)
 
 * On the level Water, change to planets using the following
   * earth
