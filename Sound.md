@@ -11,15 +11,15 @@ The ambient sound used in the game depend on the location of the level.
 
 ## Footsteps
 
-The footsteps also vary acording to the level the player is in. Places with grass in the floor has a grassy sound while floors like rock and gravel has a harder sound.
+The footsteps also vary according to the level the player is in. Places with grass in the floor has a grassy sound while floors like rock and gravel has a harder sound.
 
 ## Pickups
 
-To differenciate the pickups there are sounds when the players picks the objects and some even have a constant sound warning th player of their presence.
+To differentiate the pickups there are sounds when the players picks the objects and some even have a constant sound warning th player of their presence.
 
 ## Hits & Dying
 
-The enemies of the player produce a sound everytime they hit the player or when they die.
+The enemies of the player produce a sound every time they hit the player or when they die.
 
 ## Speeches
 
@@ -27,4 +27,4 @@ When Tim walks near the wise man, they talk to him. Each wise men have different
 
 ## Other sounds
 
-Other sounds include the menu click sounds and ...
+Other sounds include the menu click sounds.
