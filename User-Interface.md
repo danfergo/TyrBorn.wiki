@@ -1,12 +1,14 @@
-Intro
+The user interface is a big part of games because it presents visual information to the player easily.
 
 ## Menu
 
-...
+The menu consists of an image of main island of the Water Level, which is an important part of the game. It also has 2 buttons, A "New Game" button that puts the player in the Earth Level and a "Settings" button that is not yet implemented.
 
 ## Hearts
 
-...
+In all levels the player has hearts that represents the amount of life of the player. When that turns all hearts empty, by losing life to the enemies, the player dies (dying not implemented).
+
+There are 2
 
 ## Stars
 
