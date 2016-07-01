@@ -4,7 +4,11 @@ The user interface is a big part of games because it presents visual information
 
 The menu consists of an image of main island of the Water Level, which is an important part of the game. It also has 2 buttons, A "New Game" button that puts the player in the Earth Level and a "Settings" button that is not yet implemented.
 
-## Hearts
+## Ingame
+
+![2 and a half hearts](http://i.imgur.com/rPCU2JH.jpg) 
+
+### Hearts
 
 In all levels the player has hearts that represents the amount of life of the player. When that turns all hearts empty, by losing life to the enemies, the player dies (dying not implemented).
 
@@ -15,12 +19,10 @@ There are 3 types of hearts:
 
 They are shown in the screenshot below on the bottom left corner.
 
-![2 and a half hearts](http://i.imgur.com/rPCU2JH.jpg) 
-
-## Stars
+### Stars
 
 The stars indicate the number of stars that the play has. They are used in interplanet teleporters and interdimentions. The player can get them by picking um stars or souls that are found around each level.
 
-## Rays
+### Rays
 
 Rays are the lightning found in the bottom right corner of the screen. They are used to teleport to moons in the water level and to cast spells (Not yet implemented). The player can get them by picking up lightning objects spread around the level or those dropped by monsters.
