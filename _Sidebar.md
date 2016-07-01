@@ -15,7 +15,6 @@
   * [[Earth Level|Levels#earth-level]]
   * [[Water Level|Levels#water-level]]
   * [[Darkeness Den Level|Levels#darkness-den-level]]
-* [[Configuration|Configuration]]
 * [[Concept Art|Concept Art]]
   * [[Tim|Concept Art#tim]]
   * [[Darkness|Concept Art#darkness]]
