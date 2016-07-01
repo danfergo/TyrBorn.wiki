@@ -19,6 +19,7 @@
   * [[Tim|Concept Art#tim]]
   * [[Darkness|Concept Art#darkness]]
   * [[Wise Man|Concept Art#wise-man]]
+  * [[Darkness Minions|Concept Art#darkness-minions]]
 * [[Sound|Sound]]
   * [[Ambient|Sound#ambient]]
   * [[Footsteps|Sound#footsteps]]
