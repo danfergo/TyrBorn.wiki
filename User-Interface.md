@@ -17,7 +17,7 @@ There are 3 types of hearts:
 * half -  representing 10 life each;
 * empty -  representing 0 life each.
 
-They are shown in the screenshot below on the bottom left corner.
+They are shown in the screenshot above on the bottom left corner.
 
 ### Stars
 
