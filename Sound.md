@@ -23,7 +23,7 @@ The enemies of the player produce a sound everytime they hit the player or when 
 
 ## Speeches
 
-...
+When Tim walks near the wise man, they talk to him. Each wise men have different voices because their are not the same. Tim also responds to the wise men.
 
 ## Other sounds
 
