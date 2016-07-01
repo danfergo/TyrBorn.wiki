@@ -24,4 +24,21 @@ After getting all souls needed, Tim can choose to explore the world search for a
 
 ## Darkness Den Level
 
-...
+![Top view](http://i.imgur.com/Z908izb.png)
+
+This is the last level and it is where the last battle will happen. Tim has to capture souls and energy in order to activate the platforms that will help him to reach the main island where the darkness is at.
+Basically, in this level, each connection between islands needs energy and for that Tim has to find and capture the hidden energies in the islands.
+
+#### 1st Island
+![1st island](http://i.imgur.com/gESVM1W.png)
+
+#### 2nd Island
+ ![2nd island](http://i.imgur.com/H5EBCl9.png)
+ 
+#### 3rd Island
+![3d island](http://i.imgur.com/w7KnwO0.png)
+
+#### Darkness den
+![darkness den](http://i.imgur.com/SJVCdFp.png)
+
+![ruined castle](http://i.imgur.com/KD8gHiI.png)
