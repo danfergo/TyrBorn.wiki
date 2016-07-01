@@ -25,6 +25,8 @@ The enemies of the player produce a sound every time they hit the player or when
 
 When Tim walks near the Wiseman, they talk to him. Tim also responds to the Wisemen.
 
+The Darkness also speaks in the beginning of the first level.
+
 ## Other sounds
 
 Other sounds include the menu click sounds.
