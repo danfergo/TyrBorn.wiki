@@ -33,4 +33,5 @@
   * [[Rays|User Interface#rays]]
 * [[AI|AI]]
 * [[Game Controls|Game Controls]]
+* [[Cheats|Cheats]]
 * [[Videos|Videos]]
