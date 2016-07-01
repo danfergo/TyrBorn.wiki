@@ -1,4 +1,3 @@
-Intro
 
 ## Tim
 Tim is a ten years old person who has a normal life until the Darkness came to Earth with the purpose of destroying its light. Even though he does not know, his ancestors were the last warriors to defeat Darkness but for that gave up their life. Tim has the hard task of put the Darkness down for good.
@@ -23,6 +22,24 @@ This character is the evil one. Although Tim only saw it in the end, it is possi
 	 - [Walk Animation](http://i.imgur.com/atyDeWF.gifv)
  - Run
 	 - [Run Animation](http://i.imgur.com/75GFFmq.gifv)
+
+## Darkness Minions
+
+![Darkness minion](http://i.imgur.com/302JCJJ.png)
+
+This characters are the common enemies that exist in the multiple dimensions where Tim have to go. They are not very smart however they are a eminent danger to Tim. 
+
+ - IDLE
+	 - [Idle Animation](http://i.imgur.com/e9MuleT.gifv)
+ - Crawl
+	 - [Crawl Animation](http://i.imgur.com/Ur6gsux.gifv)
+ - Stand UP
+	 - [Stand up Animation](http://i.imgur.com/xNmmWSW.gifv)
+ - Attack
+	 - [Attack Animation](http://i.imgur.com/xahJzpW.gifv)
+ - Death
+	 - [Death Animation](http://i.imgur.com/vmg9qcQ.gifv)
+
 
 ## Wise Man
 ![Wise man](http://i.imgur.com/NbpHG3c.png)
