@@ -1,5 +1,7 @@
 The Sound is one of the most important parts of every game and this game would not be complete without it. It's still missing some of them but the most important ones that capture the attention of the player and immerse him in the world are still there.
 
+
+
 ## Ambient
 
 The ambient sound used in the game depend on the location of the level. 
@@ -13,12 +15,16 @@ The footsteps also vary acording to the level the player is in. Places with gras
 
 ## Pickups
 
-...
+To differenciate the pickups there are sounds when the players picks the objects and some even have a constant sound warning th player of their presence.
 
 ## Hits & Dying
 
-...
+The enemies of the player produce a sound everytime they hit the player or when they die.
 
 ## Speeches
 
 ...
+
+## Other sounds
+
+Other sounds include the menu click sounds and ...
