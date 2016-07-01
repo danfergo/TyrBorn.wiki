@@ -31,6 +31,8 @@ The final platform, is an island, where the player must free the water that was 
 
 ### Programming Challenges
 
+The development of this world brought a whole range of programming challenges to be make the walking of the character possible in this. To start, gravity physics where (re) written, taking in consideration the center of a given planet. Then controllers were created to be able to control the character's movement that is constantly chaining orientation. The positioning of objects is also an hard task here, and to help this a scripts were created o correctly orientate each object at run time. With moons this became even more complex where it had to be contemplated the constant changing position of the moon. 
+
 
 
 ## Darkness Den Level
