@@ -8,7 +8,7 @@ The menu consists of an image of main island of the Water Level, which is an imp
 
 In all levels the player has hearts that represents the amount of life of the player. When that turns all hearts empty, by losing life to the enemies, the player dies (dying not implemented).
 
-There are 2
+There are 3 types of hearts
 
 ![2 and a half hearts](http://i.imgur.com/rPCU2JH.jpg) 
 
