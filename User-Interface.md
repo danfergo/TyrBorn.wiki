@@ -4,7 +4,7 @@ The user interface is a big part of games because it presents visual information
 
 The menu consists of an image of main island of the Water Level, which is an important part of the game. It also has 2 buttons, A "New Game" button that puts the player in the Earth Level and a "Settings" button that is not yet implemented.
 
-![Menu](https://gyazo.com/4724e21dbf37d7371ba2d141d242e24b)
+![Menu](https://i.gyazo.com/4724e21dbf37d7371ba2d141d242e24b.png)
 
 ## Ingame
 
